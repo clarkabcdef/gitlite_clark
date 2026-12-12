@@ -212,7 +212,7 @@ void SomeObj::add(const std::string& f) {
     index.save();
 }
 
-void SomeObj::commit(const std::string& message) {
+void SomeObj::commit(const std::string& message) {//将暂存区保存为新提交，并推进当前分支。
     if (message.empty()) {
         Utils::exitWithMessage("Please enter a commit message.");
     }

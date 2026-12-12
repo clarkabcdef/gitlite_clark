@@ -148,6 +148,9 @@ std::string Utils::sha1(const std::vector<unsigned char>& data) {
     return SHA1::sha1(str);
 }
 
+
+
+
 /* FILE DELETION */
 /** Deletes FILE if it exists and is not a directory.  Returns true
 *  if FILE was deleted, and false otherwise.  Refuses to delete FILE
